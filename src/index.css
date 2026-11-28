@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  /* Creating custom colors */
+  --color-primary: #38f9d7;
+  --color-secondary: #43e97b;
+  --color-tertiary: #F8F8F8;
+  --color-fourth: #1b1b1b;
+
+}
